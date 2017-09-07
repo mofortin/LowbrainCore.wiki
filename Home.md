@@ -2,7 +2,7 @@
 
 Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And the main goal was to make it as customizable as it could be, meaning that every aspect of the gameplay / features can be accessed and modify directly from config file (yaml) without touching the code source.
 
-## Main features:
+## Main features :
 * Classes
 * Races
 * Multiple attributes (health, strength, dexterity, …)
@@ -12,7 +12,7 @@ Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And
 * Custom skills
 * Staffs
 
-## Additional gameplay features _(all affected by attributes and totally configurable)_:
+## Additional gameplay features :
 * Health
 * Mana
 * Damage multiplier (offensive and defensive)
@@ -28,7 +28,7 @@ Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And
 * Magic / potion effects on attack
 * Consuming potion
 
-## Future plans
+## Future plans :
 * MySQL database support
 * SQlite database support
 * Custom attributes (make your own attributes and adjust configuration with yours)
@@ -38,13 +38,13 @@ Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And
 * * Vault, CrafEconnomy, etc
 * Overall improvements
 
-## Other thoughts
+## Other thoughts :
 The hard part when implementing such features is actually to balanced them all. The default configuration are just a suggestion and you are free to customize everything to your needs and likes.
 
-## Requirements
+## Requirements :
 The plugin was coded using the latest version of JAVA 1.8 so it might not work with older version. It also currently runs on Spigot 1.12.1.
 
-## Soft dependencies:
+## Soft dependencies :
 * [HolographicDisplay](https://dev.bukkit.org/projects/holographic-displays) : to display damages, critical hit, dodged
 * [Parties](https://dev.bukkit.org/projects/parties) : if enabled, can set xp to shared within a group
 * ArmorEquipEvent : to detect when a player equips different types of equipment for item requirements.
