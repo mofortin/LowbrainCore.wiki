@@ -2,14 +2,13 @@
 Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And the main goal was to make it as customizable as it could be, meaning that every aspect of the gameplay / features can be accessed and modify directly from config file (yaml) without touching the code source.
 
 ## Main features :
-* Classes
-* Races
-* Multiple attributes (health, strength, dexterity, …)
+* [Classes](https://github.com/mofortin/LowbrainCore/wiki/Classes)
+* [Races](https://github.com/mofortin/LowbrainCore/wiki/Races)
+* [Multiple attributes (health, strength, dexterity, …)](https://github.com/mofortin/LowbrainCore/wiki/Attributes)
 * Levels
-* Custom item requirements
-* Custom spells / powers
-* Custom skills
-* Staffs
+* [Custom item requirements](https://github.com/mofortin/LowbrainCore/wiki/Item-requirements)
+* [Custom spells / powers](https://github.com/mofortin/LowbrainCore/wiki/Powers---Spells)
+* [Custom skills](https://github.com/mofortin/LowbrainCore/wiki/Skills)
 
 ## Additional gameplay features :
 * Health
