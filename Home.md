@@ -48,6 +48,8 @@ The plugin was coded using the latest version of JAVA 1.8 so it might not work w
 * [HolographicDisplay](https://dev.bukkit.org/projects/holographic-displays) : to display damages, critical hit, dodged
 * [Parties](https://dev.bukkit.org/projects/parties) : if enabled, can set xp to shared within a group
 * [ArmorEquipEvent](https://github.com/mofortin/ArmorEquipEvent) : to detect when a player equips different types of equipment for item requirements.
+* [LowbrainItems](https://github.com/mofortin/LowbrainItems) : to create customized items and staffs
+* [LowbrainMobs](https://github.com/mofortin/LowbrainMobs) : to change mob level depending on connected player's average level
 
 
 
