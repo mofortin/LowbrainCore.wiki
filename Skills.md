@@ -14,14 +14,14 @@ For each skills, you can specify which type of operation will be used when calcu
 * **1: multiplicative** : base * value ^ level-1, ex : level 1 = 20, level 2 = 20 * 1.5 ^ 2-1 = 30, level 3 = 45 (to reduce you can use value < 0, for exemple 0.75)
 * **2: multiplicative** : base + ( (base*value) * level-1), ex: level 1 = 20, level 2 = 40, level 3 = 60
 
-### Event type (event_type)
+### Event type (event_type):
 Skills can be ether executed when performing an attack with a one handed weapon (sword, axe, etc), with a bow or with both
 
 * **bow_shoot** : skill will on be usable while shooting with a bow
 * **attack_entity** : skill will on be usable while attacking an entity with a handed weapon
 * **both** : skill can be executed on both situation
 
-### Effects
+### Effects:
 You can apply more then one effect on each skill. You just need to list them. Here is a list of available effect and their purpose.
 * **fire_tick :** apply fire tick damage upon hit
 * **freeze :** apply slowness effect upon hit
@@ -45,14 +45,14 @@ Effect value have different behavior for certain kind of effects
 
 You can also use a template for each value such as min, max and function_type (well see bellow)
 
-### Effects function type (effects_function_type)
+### Effects function type (effects_function_type):
 - **function_type 0 = lineare** : a x + b
 - **function_type 1 = cubique** : a x^2 + b ==> difference between level 1 and 2 is lower then level 99 and 100
 - **function_type 2 = square** : a x^0.5 + b ==> difference between level 1 and 2 is higher then level 99 and 100
 
 When using a template (min, max, function_type) instead of a single value on effects, function_type determines the way the generated value will be calculated.
 
-### Additional configurations variables
+### Additional configurations variables:
 - **max_level** : max level at which the skill is upgradable
 - **base_skillpoints_cost** : number of skillpoints required to upgrade skill (from level 0 to level 1)
 - **base_mana_cost** : mana required to execute skill (@ level 1)
