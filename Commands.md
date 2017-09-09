@@ -3,27 +3,18 @@
 Use /help lbcore [subcommand] for more information
 
 ## Stats related
-- /lbcore stats - show your player stats
-- /lbcore stats <player> - show stats of player
-- /lbcore togglestats <false or true> - hide or show stats slbcoreboard
-- /lbcore togglestats <0 or 1> - hide or show stats slbcoreboard
-- /lbcore togglestats - toggle stats scoreboard
-- /lbcore showstats - toggle on stats scoreboard
-- /lbcore hidestats - toggle off stats scoreboard
-- /lbcore mobkills <name> - show how many time you killed this mob
-- /lbcore mobkills - show the number of kills you got for each mob
-- /lbcore mypowers - show your available powers
-- /lbcore nextlvl - show how much experience is needed for next level
-- /lbcore xp - amount of experience needed left to achieve next level
-
-- /lbcore classes - show all class basic attributes
-- /lbcore setclass <name> - set your class
-- /lbcore setclass rdm/random - set a random class
-- /lbcore races - show all races basic attributes
-- /lbcore setrace <name> - set your race
-- /lbcore setrace rdm/random - set a random race
-- /lbcore cast <spell name> - cast a spell to yourself
-- /lbcore cast <spell name> <player name> - cast a spell to someone
+* /lbcore stats - show your player stats
+* /lbcore stats <player> - show stats of player
+* /lbcore togglestats <false or true> - hide or show stats slbcoreboard
+* /lbcore togglestats <0 or 1> - hide or show stats slbcoreboard
+* /lbcore togglestats - toggle stats scoreboard
+* /lbcore showstats - toggle on stats scoreboard
+* /lbcore hidestats - toggle off stats scoreboard
+* /lbcore mobkills <name> - show how many time you killed this mob
+* /lbcore mobkills - show the number of kills you got for each mob
+* /lbcore mypowers - show your available powers
+* /lbcore nextlvl - show how much experience is needed for next level
+* /lbcore xp - amount of experience needed left to achieve next level
 
 ## skill related
 - /lbcore skills - show the list of skills and their current level
@@ -57,6 +48,14 @@ Use /help lbcore [subcommand] for more information
 - /lbcore completereset true - reset you whole character (including level gained and xp)
 - /lbcore reset <class> - reset your attributes to your new class
 - /lbcore reset <class> <race>  - reset your attributes to your new class and new race
+* /lbcore classes - show all class basic attributes
+* /lbcore setclass <name> - set your class
+* /lbcore setclass rdm/random - set a random class
+* /lbcore races - show all races basic attributes
+* /lbcore setrace <name> - set your race
+* /lbcore setrace rdm/random - set a random race
+* /lbcore cast <spell name> - cast a spell to yourself
+* /lbcore cast <spell name> <player name> - cast a spell to someone
 
 ## Admin related
 - /lbcore save-all - save all player stats
