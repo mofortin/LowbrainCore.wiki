@@ -3,6 +3,13 @@ Skills are special abilities that each player can upgrade as they level up. Unli
 That is when skill points are useful because they allow players to upgrade their skills.
 Skills are also highly customizable.
 
+**Useful commands:**
+- /lbcore setskill <name> : to set the current skill
+- /lbcore skills : to list all skills and their level
+- /lbcore upskill <name> : to upgrade a skill to his next level
+
+Take note that skills are executed while pressing the shift key.
+
 ***
 
 ## Configuration ([skills.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/skills.yml))
