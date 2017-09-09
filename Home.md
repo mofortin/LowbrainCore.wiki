@@ -45,7 +45,7 @@ The plugin was coded using the latest version of JAVA 1.8 so it might not work w
 ## Soft dependencies :
 * [HolographicDisplay](https://dev.bukkit.org/projects/holographic-displays) : to display damages, critical hit, dodged
 * [Parties](https://dev.bukkit.org/projects/parties) : if enabled, can set xp to shared within a group
-* ArmorEquipEvent : to detect when a player equips different types of equipment for item requirements.
+* [ArmorEquipEvent](https://github.com/mofortin/ArmorEquipEvent) : to detect when a player equips different types of equipment for item requirements.
 
 
 
