@@ -48,14 +48,14 @@ Use /help lbcore [subcommand] for more information
 - /lbcore completereset true - reset you whole character (including level gained and xp)
 - /lbcore reset <class> - reset your attributes to your new class
 - /lbcore reset <class> <race>  - reset your attributes to your new class and new race
-* /lbcore classes - show all class basic attributes
-* /lbcore setclass <name> - set your class
-* /lbcore setclass rdm/random - set a random class
-* /lbcore races - show all races basic attributes
-* /lbcore setrace <name> - set your race
-* /lbcore setrace rdm/random - set a random race
-* /lbcore cast <spell name> - cast a spell to yourself
-* /lbcore cast <spell name> <player name> - cast a spell to someone
+- /lbcore classes - show all class basic attributes
+- /lbcore setclass <name> : set your class
+- /lbcore setclass rdm/random : set a random class
+- /lbcore races : show all races basic attributes
+- /lbcore setrace <name> : set your race
+- /lbcore setrace rdm/random : set a random race
+- /lbcore cast <spell name> : cast a spell to yourself
+- /lbcore cast <spell name> <player name> : cast a spell to someone
 
 ## Admin related
 - /lbcore save-all - save all player stats
