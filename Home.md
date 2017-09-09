@@ -10,6 +10,7 @@ Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And
 * [Custom spells / powers](https://github.com/mofortin/LowbrainCore/wiki/Powers---Spells)
 * [Custom skills](https://github.com/mofortin/LowbrainCore/wiki/Skills)
 * [Commands](https://github.com/mofortin/LowbrainCore/wiki/Commands)
+* [Permissions](https://github.com/mofortin/LowbrainCore/wiki/Permissions)
 
 ## Additional gameplay features :
 * Health
