@@ -61,5 +61,5 @@ Use /help lbcore [subcommand] for more information
 ## Admin related
 - /lbcore save-all - save all player stats
 - /lbcore save - save your stats
-- /lbcore relaod - reload plugin
+- /lbcore reload - reload plugin
 
