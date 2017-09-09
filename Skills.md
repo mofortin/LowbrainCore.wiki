@@ -5,8 +5,11 @@ Skills are also highly customizable.
 
 **Useful commands:**
 - /lbcore setskill <name> : to set the current skill
-- /lbcore skills : to list all skills and their level
+- /lbcore skills : to list all skills and their current level
 - /lbcore upskill <name> : to upgrade a skill to his next level
+- /lbcore getskill : get current skill
+- /lbcore skill <name> : get the skill description
+- /lbcore myskill <name> : get the skill info (+level)
 
 Take note that skills are executed while pressing the shift key.
 
