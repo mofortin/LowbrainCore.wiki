@@ -1,1 +1,9 @@
-# c
+### Main config ([config.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/config.yml))
+### Classes ([classes.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/classes.yml))
+### Races ([races.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/races.yml))
+### Parameters ([default_parameters.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/default_parameters.yml))
+### Internationalization ([internationalization.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/internationalization.yml))
+### Item requirements ([itemsrequirements.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/itemsrequirements.yml))
+### Mob experiences ([mobsxp.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/mobsxp.yml))
+### Powers ([powers.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/powers.yml))
+### Skills ([skills.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/skills.yml))
