@@ -36,7 +36,7 @@ Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And
 * Implement new skills
 * Implement new powers/spells
 * Make it compatible with popular plugins (need suggestions)
-* * Vault, CrafEconnomy, etc
+* * Vault, CraftEconnomy, etc
 * Overall improvements
 * Implements passive skills
 * Improve attributes API capability
