@@ -28,4 +28,8 @@ After choosing your race and class, you will be presented with a list of powers 
 To cast a spell, you simply need to use the following command : "/lbcore cast {name} {player}". The second parameter "{player}" is for the player you wish to cast the spell to and is optional. If the parameter is not set, the cast will apply to yourself. Each powers have different cooldown timeout, cast range, duration and amplifier.
 
 ## Skills
-Skills are special abilities that can be executed when attacking (with bow, handheld weapon or both).
+Skills are special abilities that can be executed when attacking (with bow, handheld weapon or both). Unlike powers, each player will start with all implemented skills. But, skills start @ level 0, and need to be upgrade to at least level 1 to be used. To upgrade your skills you will need skill points. Each skills have different requirements such as : needed skill points to upgrade, player level, etc.
+
+You should choose where you use your skill points because, by default, you gain one skill point each 5 level. At this rate you should not be able to upgrade all skills.
+
+One you have chosen the skill you wish to upgrade that you meat the requirements, you can use the command "/lbcore upskill {name}". This will upgrade the specified skill to the next level. Now, to use your skill you must first set it as your active one with the following command : "/lbcore setskill {name}". Once everything is set, you can use it by holding the SHIFT KEY while performing an attackt. Some skills can only be performed while shooting with a bow, some with an handheld and others can be used while performing both types of attack.
