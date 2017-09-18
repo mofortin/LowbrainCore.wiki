@@ -6,6 +6,7 @@ Lowbrain Core is a plugin I created to add a new aspect of RPG to minecraft. And
 * [Races](https://github.com/mofortin/LowbrainCore/wiki/Races)
 * [Multiple attributes (health, strength, dexterity, …)](https://github.com/mofortin/LowbrainCore/wiki/Attributes)
 * Levels
+* On screen stats board
 * [Custom item requirements](https://github.com/mofortin/LowbrainCore/wiki/Item-requirements)
 * [Custom spells / powers](https://github.com/mofortin/LowbrainCore/wiki/Powers-(Spells))
 * [Custom skills](https://github.com/mofortin/LowbrainCore/wiki/Skills)
