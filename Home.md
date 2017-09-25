@@ -48,7 +48,7 @@ In-game screenshots are available [HERE](https://github.com/mofortin/LowbrainCor
 The hard part when implementing such features is actually to balanced them all. The default configuration are just a suggestion and you are free to customize everything to your needs and likes.
 
 ## Requirements :
-The plugin was coded using the latest version of JAVA 1.8 so it might not work with older version. It also currently runs on Spigot 1.12.1.
+The plugin was coded using the latest version of JAVA 1.8 so it might not work with older version. It also currently runs on Spigot 1.12
 
 ## Soft dependencies :
 * [HolographicDisplay](https://dev.bukkit.org/projects/holographic-displays) : to display damages, critical hit, dodged
