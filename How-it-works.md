@@ -13,7 +13,7 @@ When a new client (player) connects to your server, a new file name with his GUI
 
 # For client (player)
 
-When you first connect, your player will be initiated will all the initial values set by the server admin. To begin your new character, you must first set your class and your race. To do so, you will need to use the command "/lbcore setclass {name}" and "/lbcore setrace {name}". But first, you can list the available classes and races using the command "/lbcore classes" and "/lbcore races". More on avaible command [HERE](https://github.com/mofortin/LowbrainCore/wiki/Commands).
+When you first connect, your player will be initiated will all the initial values set by the server admin. To begin your new character, you must first set your class and your race. To do so, you will need to use the command "/lb core setclass {name}" and "/lb core setrace {name}". But first, you can list the available classes and races using the command "/lb core classes" and "/lb core races". More on avaible command [HERE](https://github.com/mofortin/LowbrainCore/wiki/Commands).
 
 One your race and class are set, you can now start your journey. Your stats board will be available for you to quickly check you current status (level, mana, experience, etc.).
 
@@ -23,13 +23,13 @@ Depending on the configuration set by the admin, you should start with a certain
 Your attributes will determine many thing. Depending on how the server admin configured the server, it can determine how much damage you take (from any type of source, entity, fire, magic, etc.), how much damage you inflict, your precision with bow, etc. So you should choose what type of character you wanna be and set your attributes according to it.
 
 ## Powers / spells
-After choosing your race and class, you will be presented with a list of powers that is available to you, also depending on how the server is configured. You can list your powers with the following command : "/lbcore mypowers". Unlike skills, powers cannot be upgrade, instead your attributes will determine how strong your spells are.
+After choosing your race and class, you will be presented with a list of powers that is available to you, also depending on how the server is configured. You can list your powers with the following command : "/lb core mypowers". Unlike skills, powers cannot be upgrade, instead your attributes will determine how strong your spells are.
 
-To cast a spell, you simply need to use the following command : "/lbcore cast {name} {player}". The second parameter "{player}" is for the player you wish to cast the spell to and is optional. If the parameter is not set, the cast will apply to yourself. Each powers have different cooldown timeout, cast range, duration and amplifier.
+To cast a spell, you simply need to use the following command : "/lb core cast {name} {player}". The second parameter "{player}" is for the player you wish to cast the spell to and is optional. If the parameter is not set, the cast will apply to yourself. Each powers have different cooldown timeout, cast range, duration and amplifier.
 
 ## Skills
 Skills are special abilities that can be executed when attacking (with bow, handheld weapon or both). Unlike powers, each player will start with all implemented skills. But, skills start @ level 0, and need to be upgrade to at least level 1 to be used. To upgrade your skills you will need skill points. Each skills have different requirements such as : needed skill points to upgrade, player level, etc.
 
 You should choose where you use your skill points because, by default, you gain one skill point each 5 level. At this rate you should not be able to upgrade all skills.
 
-One you have chosen the skill you wish to upgrade that you meat the requirements, you can use the command "/lbcore upskill {name}". This will upgrade the specified skill to the next level. Now, to use your skill you must first set it as your active one with the following command : "/lbcore setskill {name}". Once everything is set, you can use it by holding the SHIFT KEY while performing an attackt. Some skills can only be performed while shooting with a bow, some with an handheld and others can be used while performing both types of attack.
+One you have chosen the skill you wish to upgrade that you meat the requirements, you can use the command "/lb core upskill {name}". This will upgrade the specified skill to the next level. Now, to use your skill you must first set it as your active one with the following command : "/lb core setskill {name}". Once everything is set, you can use it by holding the SHIFT KEY while performing an attack. Some skills can only be performed while shooting with a bow, some with an handheld and others can be used while performing both types of attack.
