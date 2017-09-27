@@ -21,7 +21,6 @@ function format goes like this : 0.5 * {0} + 0.5 * {1} + 10, strength, dexterity
     minimum: 0.05
     range: 2.0
 ```
-
 if there is no range. the damage is just multiplied
 if a range is set, (higher than 0) a random value between the maximum range and minimum will be calculated
 
@@ -95,25 +94,29 @@ reputation:
    from: -11
    to: -inf
 
-# mathematics to when player kills another player
+# when player kills another player
+# caught with EntityDeathEvent when both damager and damagee are players
 on_player_kills_player:
+ # disabling this functionality will remove any experience gained when a player kills another player
  enable: true
- # the initial amount of experience gained on kill
+ # this initial amount of experience gained on kill. it is use as a base
  base_exp: 25
- # multiplier by which base exp is multiply by level
+ # multiplier by which base exp is multiplied by level
  killer_level_gain_multiplier: 0.5
  # multiplier by which base exp is multiply by level difference between players (low lvl player kill high lvl player = higher exp gain and vice-versa)
  level_difference_multiplier: 0.5
+ # with theses parameters, a low level player killing a high level player will gain much more experience then the way arround
 
-# mathematics to when a player attack another entity
-# maximum doesn't necessarily mean the higher value possible. it is meant to be the best value possible
+# when a player attack another entity (mobs or player, it doesn't mather)
+# caught by EntityAttackEntityEvent when the damager is a player
 on_player_attack_entity:
 
  # enable critical hit
+ # allows player to randomly do critical hit (increasing the damage)
  critical_hit:
   enable: true
+  # the chance percentage to do a critical hit
   chance:
-   function:
    maximum: 0.15
    minimum: 0
    range: 0
@@ -121,9 +124,8 @@ on_player_attack_entity:
     agility: 0.25
     intelligence: 0.5
     dexterity: 0.25
- # the multiplier apply to the damage when a player succeed a critical hit
+  # the multiplier apply to the damage when a player succeed a critical hit
   damage_multiplier:
-   function:
    maximum: 1.75
    minimum: 1.25
    range: 0.05
@@ -133,14 +135,14 @@ on_player_attack_entity:
     dexterity: 0.5
 
  # enable player to have a chance to apply magic(potion) effect
+ # you will be able to define what are the magic effects in the section bellow
  chance_of_creating_magic_attack:
-  function:
   maximum: 0.5
   minimum: 0.0
   variables:
    intelligence: 1.0
 
- # in case of magic attack succeeded, craete the potion effect depending on variables
+ # in case of magic attack succeeded, create the potion effect
  # to better understand effect level, look for the minecraft potion effect wiki on internet
  creating_magic_attack:
   enable: true
@@ -153,20 +155,22 @@ on_player_attack_entity:
     dexterity: 0.25
 
   # you can specify for each type of effect, the maximum and minimum level, and the variables
+  # for more information on status (potion) effects : https://minecraft.gamepedia.com/Status_effect
+  # if  succeeded, the effect will be directly applied to the entity being hit.
   harm:
    enable: true
    maximum: 3
    minimum: 0
    variables:
     intelligence: 1.0
-  # maximum and minimum have no effect on blindness effect
+  # maximum and minimum have no effect on blindness
   blindness:
    enable: true
    maximum: 4
    minimum: 0
    variables:
     intelligence: 1.0
-  # maximum and minimum have no effect on confusion effect
+  # maximum and minimum have no effect on confusion
   confusion:
    enable: true
    maximum: 4
@@ -198,20 +202,23 @@ on_player_attack_entity:
    variables:
     intelligence: 1.0
 
- # mathematics to when a player attack an entity with a weapon (sword, axe, any other type of weapon hit)
+ # bellow are the damage multiplers for different types of attack
+ # the damage will be applied to the current event damage.
+ # like so : event.setDamage(event.getDamage * multiplier);
+
+ # when a player attack an entity with a weapon (sword, axe, any other type of handheld item)
  by_weapon:
   enable: true
-  function:
   maximum: 2.5
   minimum: 0.05
   range: 0.015
   variables:
    strength: 1.0
 
- # mathematics to when a player attack an entity with a magic item (potion, flame, etc)
+ # when a player attack an entity with a magic item (potion, flame, etc)
+ # when using LowbrainItem, attack with a staff will be considered as magic.
  by_magic:
   enable: true
-  function:
   maximum: 2.5
   minimum: 0.05
   range: 0.015
@@ -219,10 +226,9 @@ on_player_attack_entity:
    intelligence: 0.85
    dexterity: 0.15
 
- # mathematics to when a player attack an entity with a projectile (mainly arrows)
+ # when a player attack an entity with a projectile (mainly arrows)
  by_projectile:
   enable: true
-  function:
   maximum: 1.5
   minimum: 0.05
   range: 0.015
@@ -234,30 +240,31 @@ on_player_attack_entity:
  # when the entity is an other player, it will be merge with the chance to dodge an attack of the other player
  chance_of_missing:
   enable: true
-  function:
   maximum: 0.01
   minimum: 0.15
   variables:
    agility: 1
 
- # enable backstab damage booster
+ # enable backstab damage multiplier
+ # allows player to do additional damage when hitting an entity from behind 
  # by default backstab multiply damage by 1.15 but you can still modify it
  backstab:
   enable: true
-  function:
   maximum: 1.15
   minimum: 1.15
   range: 0
   variables:
 
-# mathematics to when a player gets damaged (any source)
+# when a player gets damaged (any source)
+# caught by both EntityDamageEvent and EntityAttackEntityEvent 
 on_player_get_damaged:
  # you can specify the damage multipliers for each source of damage
- # you can specify a default. if the default is enabled, it will be used whenever the source is not defined here
+ # you can specify a default. if the default is enabled, it will be used whenever the source is not defined or not found bellow
  # if you delete a section (source) it will do the same as disabelling it
+ # here is the list of all possible cause
+ # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
  by_magic:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -266,7 +273,6 @@ on_player_get_damaged:
 
  by_poison:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -275,7 +281,6 @@ on_player_get_damaged:
 
  by_wither:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -284,7 +289,6 @@ on_player_get_damaged:
 
  by_void:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -292,7 +296,6 @@ on_player_get_damaged:
 
  by_fire:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -302,7 +305,6 @@ on_player_get_damaged:
 
  by_lava:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -312,7 +314,6 @@ on_player_get_damaged:
 
  by_lightning:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -322,7 +323,6 @@ on_player_get_damaged:
 
  by_hot_floor:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -332,7 +332,6 @@ on_player_get_damaged:
 
  by_fire_tick:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -342,7 +341,6 @@ on_player_get_damaged:
 
  by_explosion:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -351,7 +349,6 @@ on_player_get_damaged:
 
  by_fall:
   enable: true
-  function:
   maximum: 0.5
   minimum: 1.0
   variables:
@@ -360,7 +357,6 @@ on_player_get_damaged:
 
  by_fly_into_wall:
   enable: true
-  function:
   maximum: 0.5
   minimum: 1.0
   variables:
@@ -369,7 +365,6 @@ on_player_get_damaged:
 
  by_contact:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -377,7 +372,6 @@ on_player_get_damaged:
 
  by_arrow:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -385,7 +379,6 @@ on_player_get_damaged:
 
  by_projectile:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -393,7 +386,6 @@ on_player_get_damaged:
 
  by_weapon:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -401,7 +393,6 @@ on_player_get_damaged:
 
  by_suffocation:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -411,7 +402,6 @@ on_player_get_damaged:
 
  by_starvation:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   variables:
@@ -421,7 +411,6 @@ on_player_get_damaged:
 
  by_drowning:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -432,7 +421,6 @@ on_player_get_damaged:
  # set a default values
  by_default:
   enable: true
-  function:
   maximum: 0.3333
   minimum: 1.0
   variables:
@@ -442,7 +430,6 @@ on_player_get_damaged:
  # it wont reduce the level but the duration
  reducing_bad_potion_effect:
   enable: true
-  function:
   maximum: 0.333
   minimum: 1.0
   range: 0.15
@@ -453,7 +440,6 @@ on_player_get_damaged:
  # it also has the chance to remove completitly the effects
  chance_of_removing_magic_effect:
   enable: true
-  function:
   maximum: 0.5
   minimum: 0.0
   variables:
@@ -461,29 +447,32 @@ on_player_get_damaged:
    intelligence: 0.2
    dexterity: 0.1
 
-# the chance to dodge an attack
+ # the chance to dodge an attack
+ # allows player to randomly dodge attacks 
  chance_of_dodging:
   enable: true
-  function:
   maximum: 0.15
   minimum: 0.01
   variables:
    agility: 1
 
-# mathematics to when a player shoots with a bow
+# when a player shoots with a bow
+# caught by EntityShootBowEvent when the shooter is a player
 on_player_shoot_bow:
  enable: true
  # precision will affect arrow vector(direction) on both x and y axes
+ # a perfect precision will be 1 since the vector direction will not be affected by the multiplier
  precision:
-  function:
   minimum: 0.5
   maximum: 1
   variables:
    dexterity: 1
-  range: 0.025
+  range: 0.015
  # the speed will affect the arrow vector velocity
+ # higher multiplier means higher velocity. this can cause small visual glitch,
+ # when shooting the arrow may look like its going in the wrong direction but is actually going in the right one.
+ # Still, when the arrow finally hit something, it will be in the right spot
  speed:
-  function:
   maximum: 2.0
   minimum: 0.5
   variables:
@@ -491,21 +480,22 @@ on_player_shoot_bow:
    dexterity: 0.333
   range: 0.05
 
-# mathematics to when a player consume a potion
-# will affect potion duration and level on consuming
+# when a player consume a potion
+# allows player to increase their potion effect on consomption depending on their stats
+# will affect potion duration and level on consomption
 on_player_consume_potion:
  enable: true
- function:
  range: 0.1
  maximum: 2.0
  minimum: 1.0
  variables:
   intelligence: 1.0
 
-# mathematics to when a player dies
+# when a player dies
 on_player_dies:
  enable: true
  # percentage of experience a player lose on death
+ # this does not affect minecraft in-game experience but only the player's plugin experience.
  xp_loss: 15
 
  # item drop will affect the amount of dropped item
@@ -519,58 +509,63 @@ on_player_dies:
    intelligence: 0.85
    agility: 0.15
 
-# mathematics to all generic player attributes
+# generic player attributes
 # google minecraft generic attributes for more informations
+# or visit : https://minecraft.gamepedia.com/Attribute
 player_attributes:
+ # affects player movement speed
  movement_speed:
   enable: true
-  function:
   maximum: 0.3
   minimum: 0.2
   variables:
    agility: 1.0
+
+ # affects player attack speed (the little bar appearing on screen while attacking)
  attack_speed:
   enable: true
-  function:
   maximum: 7
   minimum: 3
   variables:
    agility: 0.85
    dexterity: 0.15
+ 
+ # this is actually not a real minecraft attribute
+ # it affects the total mana a player has
  total_mana:
   enable: true
-  function:
-  #max and min for mana isn't use, (use race base and max mana instead)
+  # max and min for mana isn't use, (use race base and max mana instead)
   maximum: 50
   minimum: 10
   variables:
    intelligence: 1.0
+ 
  total_health:
   enable: true
-  function:
-  #max and min for health isn't use, (use race base and max health instead)
+  # max and min for health isn't use, (use race base and max health instead)
   maximum: 50
   minimum: 10
   variables:
    vitality: 1.0
+ 
+ # affects the quantity of regen mana per regeneration tick
  mana_regen:
   enable: true
-  function:
   maximum: 2.5
   minimum: 0.0
   variables:
    intelligence: 1.0
+
  luck:
   enable: true
-  function:
   maximum: 512
   minimum: 0
   variables:
    intelligence: 0.85
    agility: 0.15
+
  knockback_resistance:
   enable: true
-  function:
   maximum: 0.99
   minimum: 0.0
   variables:
