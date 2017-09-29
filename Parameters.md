@@ -5,7 +5,7 @@ minimum : the worst value possible<br/>
 variables : the amounts by wich the specific attribute is multiplied by to calculate the x value<br/>
 range : creates a range and get a random number in that range<br/>
 
-function: you can use your own string function if you want to. If a function is defines it will automatically be used instead of variables<br/>.
+function: you can use your own string function if you want to. If a function is defines it will automatically be used instead of variables.<br/>
 Function format goes like this : 0.5 * {0} + 0.5 * {1} + 10, strength, dexterity<br/>
 
 ### exemple:
