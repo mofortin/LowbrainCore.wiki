@@ -17,12 +17,24 @@ function format goes like this : 0.5 * {0} + 0.5 * {1} + 10, strength, dexterity
     variables:
       strength: 0.333
       dexterity: 0.666
-    maximum: 2.5
-    minimum: 0.05
-    range: 2.0
+    maximum: 2
+    minimum: 0.5
+    range: 0.015
 ```
-if there is no range. the damage is just multiplied
-if a range is set, (higher than 0) a random value between the maximum range and minimum will be calculated
+Now lets explain the example.
+
+Lets say our player is Level 75 with 45 strength and 80 dexterity. The default damage done by a bow is about 11.<br/>
+The formula will look like this : <br/>
+Using function_type 1 (cubic) and with a max stats to 100
+- a (slope) =  (maximum - minimum) / (max_stats)^2 = (2 - 0.5) / 100^2 = 0.00015
+- x (variables) = 0.333 * strength + 0.666 * dexterity = 0.333 * 45 + 0.666 * 80 = 68.265
+- b (origin) = minimum = 0.5
+- result = a * x^2 + b = 1.199 <== this is our multiplier.
+
+Then, we take that result and generate an random value between (result - 0.015 , result + 0.015).
+Let say we got 1.15 as a final multiplier. Now the the damage will be 11 * 1.15 = 12.65
+
+If there is no range (or zero). the damage is just multiplied directly
 
 ### function types:
 - function_type **0** = linear : a x + b
