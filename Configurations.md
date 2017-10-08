@@ -12,7 +12,7 @@ This is where you can configure each races available as well as add your own.
 ### [Parameters](https://github.com/mofortin/LowbrainCore/wiki/Parameters) ([default_parameters.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/default_parameters.yml))
 This is where most of the gameplay features are configured. You can ether edit this default file are create your own and change the filename in the config.yml.
 
-### Internationalization ([internationalization.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/internationalization.yml))
+### Localization([localization.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/internationalization.yml))
 Each message send to player can be modified here to your liking. It is primarily use to change the language used.
 
 ### Item requirements ([itemsrequirements.yml](https://github.com/mofortin/LowbrainCore/blob/master/resources/itemsrequirements.yml))
