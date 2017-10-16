@@ -4,4 +4,4 @@
 * lb.core.save : save you own stats
 * lb.core.stats-others : show other players stats
 * lb.core.reload : reload plugin
-* lb.core.setattributes-others : set / change other players attributes by command
+* lb.core.set-attributes-others : set / change other players attributes by command
